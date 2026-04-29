@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+   <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <h2>cadastro</h2>
+        <form method="get" action="cadastrobanco.php">
+          <!--textbox-->
+          <label for ="nome">Nome:</label>
+          <input type="text" id="nome" name="nome" name="nome" required>
+          
+            <!--email-->
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <!--password-->
+            <label for="senha">Senha:</label>
+            <input type="password" id="senha" name="senha" required>
+
+
+            <!--select-->
+           <label for =carros>escolha um carro:</label>
+           <select id="carros" name="carros">
+            <option value="fiat">fiat</option> 
+            <option value="ford">ford</option>
+            <option value="chevrolet">chevrolet</option>
+            <option value="toyota">toyota</option>
+                
+           </select>
+
+            <!--Radio buttons -->
+            <label>sexo:</label>
+            <div class=" radio-group">
+                <input type="radio" id="masculino" name="sexo" value="masculino">
+                <label for="masculino">Masculino</label>
+
+                <input type="radio" id="feminino" name="sexo" value="feminino">
+                <label for="feminino">Feminino</label>
+            </div>
+           <!--textarea--> 
+            <label for="mensagem">mensagem:</label>
+            <textarea id="mensagem" name="mensagem" rows="4" rows="4"></textarea>
+
+            <input type="submit" value="Enviar">
+
+
+    </div>
+</body>
+</html>
